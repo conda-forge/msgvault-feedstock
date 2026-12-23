@@ -1,5 +1,5 @@
 context:
-  version: "0.28.0"
+  version: "0.29.0"
 
 package:
   name: msgvault
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/wesm/msgvault/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: b23779a4df0f56fd1a311a84280649618dcfb0e81037ddf4920985d362b3f7b7
+    sha256: 13bd6b7fcba99cd610ed919e86e37858a6b771128572332de13adabede1c48a9
     target_directory: src
 
 build:
